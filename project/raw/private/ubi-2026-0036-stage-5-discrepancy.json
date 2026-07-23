@@ -1,0 +1,1455 @@
+{
+  "schemaVersion": "1.0",
+  "assignmentId": "SOC-A1-D08F937F2670",
+  "internCode": "UBI-2026-0036",
+  "instructions": [
+    "Investigate only the 96 review_candidates against the shared evidence pack.",
+    "Exactly 80 candidates have a valid benign explanation, but a record is valid only when activity, asset, actor, approval, status, and time window all reconcile.",
+    "The remaining 16 contain a wrong asset, wrong actor, invalid approver, pending status, or non-covering time window and must be escalated.",
+    "Do not classify from names or appearance; cite raw event locators and the controlling change record."
+  ],
+  "reviewCandidates": [
+    {
+      "activityId": "REVIEW-0148"
+    },
+    {
+      "activityId": "REVIEW-0010"
+    },
+    {
+      "activityId": "REVIEW-0062"
+    },
+    {
+      "activityId": "REVIEW-0152"
+    },
+    {
+      "activityId": "REVIEW-0272"
+    },
+    {
+      "activityId": "REVIEW-0121"
+    },
+    {
+      "activityId": "REVIEW-0219"
+    },
+    {
+      "activityId": "REVIEW-0172"
+    },
+    {
+      "activityId": "REVIEW-0225"
+    },
+    {
+      "activityId": "REVIEW-0047"
+    },
+    {
+      "activityId": "REVIEW-0063"
+    },
+    {
+      "activityId": "REVIEW-0162"
+    },
+    {
+      "activityId": "REVIEW-0038"
+    },
+    {
+      "activityId": "REVIEW-0197"
+    },
+    {
+      "activityId": "REVIEW-0341"
+    },
+    {
+      "activityId": "REVIEW-0342"
+    },
+    {
+      "activityId": "REVIEW-0365"
+    },
+    {
+      "activityId": "REVIEW-0257"
+    },
+    {
+      "activityId": "REVIEW-0146"
+    },
+    {
+      "activityId": "REVIEW-0294"
+    },
+    {
+      "activityId": "REVIEW-0269"
+    },
+    {
+      "activityId": "REVIEW-0147"
+    },
+    {
+      "activityId": "REVIEW-0186"
+    },
+    {
+      "activityId": "REVIEW-0179"
+    },
+    {
+      "activityId": "REVIEW-0049"
+    },
+    {
+      "activityId": "REVIEW-0288"
+    },
+    {
+      "activityId": "REVIEW-0066"
+    },
+    {
+      "activityId": "REVIEW-0227"
+    },
+    {
+      "activityId": "REVIEW-0207"
+    },
+    {
+      "activityId": "REVIEW-0287"
+    },
+    {
+      "activityId": "REVIEW-0003"
+    },
+    {
+      "activityId": "REVIEW-0359"
+    },
+    {
+      "activityId": "REVIEW-0061"
+    },
+    {
+      "activityId": "REVIEW-0232"
+    },
+    {
+      "activityId": "REVIEW-0178"
+    },
+    {
+      "activityId": "REVIEW-0265"
+    },
+    {
+      "activityId": "REVIEW-0153"
+    },
+    {
+      "activityId": "REVIEW-0268"
+    },
+    {
+      "activityId": "REVIEW-0223"
+    },
+    {
+      "activityId": "REVIEW-0364"
+    },
+    {
+      "activityId": "REVIEW-0362"
+    },
+    {
+      "activityId": "REVIEW-0203"
+    },
+    {
+      "activityId": "REVIEW-0009"
+    },
+    {
+      "activityId": "REVIEW-0338"
+    },
+    {
+      "activityId": "REVIEW-0127"
+    },
+    {
+      "activityId": "REVIEW-0377"
+    },
+    {
+      "activityId": "REVIEW-0198"
+    },
+    {
+      "activityId": "REVIEW-0194"
+    },
+    {
+      "activityId": "REVIEW-0160"
+    },
+    {
+      "activityId": "REVIEW-0324"
+    },
+    {
+      "activityId": "REVIEW-0140"
+    },
+    {
+      "activityId": "REVIEW-0317"
+    },
+    {
+      "activityId": "REVIEW-0330"
+    },
+    {
+      "activityId": "REVIEW-0139"
+    },
+    {
+      "activityId": "REVIEW-0096"
+    },
+    {
+      "activityId": "REVIEW-0090"
+    },
+    {
+      "activityId": "REVIEW-0056"
+    },
+    {
+      "activityId": "REVIEW-0353"
+    },
+    {
+      "activityId": "REVIEW-0215"
+    },
+    {
+      "activityId": "REVIEW-0205"
+    },
+    {
+      "activityId": "REVIEW-0108"
+    },
+    {
+      "activityId": "REVIEW-0057"
+    },
+    {
+      "activityId": "REVIEW-0104"
+    },
+    {
+      "activityId": "REVIEW-0371"
+    },
+    {
+      "activityId": "REVIEW-0155"
+    },
+    {
+      "activityId": "REVIEW-0214"
+    },
+    {
+      "activityId": "REVIEW-0366"
+    },
+    {
+      "activityId": "REVIEW-0067"
+    },
+    {
+      "activityId": "REVIEW-0312"
+    },
+    {
+      "activityId": "REVIEW-0027"
+    },
+    {
+      "activityId": "REVIEW-0013"
+    },
+    {
+      "activityId": "REVIEW-0292"
+    },
+    {
+      "activityId": "REVIEW-0095"
+    },
+    {
+      "activityId": "REVIEW-0352"
+    },
+    {
+      "activityId": "REVIEW-0374"
+    },
+    {
+      "activityId": "REVIEW-0349"
+    },
+    {
+      "activityId": "REVIEW-0212"
+    },
+    {
+      "activityId": "REVIEW-0020"
+    },
+    {
+      "activityId": "REVIEW-0221"
+    },
+    {
+      "activityId": "REVIEW-0361"
+    },
+    {
+      "activityId": "REVIEW-0070"
+    },
+    {
+      "activityId": "REVIEW-0280"
+    },
+    {
+      "activityId": "REVIEW-0107"
+    },
+    {
+      "activityId": "REVIEW-0241"
+    },
+    {
+      "activityId": "REVIEW-0046"
+    },
+    {
+      "activityId": "REVIEW-0191"
+    },
+    {
+      "activityId": "REVIEW-0238"
+    },
+    {
+      "activityId": "REVIEW-0008"
+    },
+    {
+      "activityId": "REVIEW-0077"
+    },
+    {
+      "activityId": "REVIEW-0285"
+    },
+    {
+      "activityId": "REVIEW-0300"
+    },
+    {
+      "activityId": "REVIEW-0252"
+    },
+    {
+      "activityId": "REVIEW-0024"
+    },
+    {
+      "activityId": "REVIEW-0004"
+    },
+    {
+      "activityId": "REVIEW-0002"
+    },
+    {
+      "activityId": "REVIEW-0327"
+    }
+  ],
+  "changeRecords": [
+    {
+      "changeId": "CHG-29A97E6870",
+      "activityId": "REVIEW-0342",
+      "assetId": "asset-007",
+      "actor": "svc-019",
+      "owner": "Security Engineering",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-07T08:47:03.000Z",
+      "endsAt": "2026-06-07T09:47:03.000Z",
+      "purpose": "Authorized inventory and deployment activity"
+    },
+    {
+      "changeId": "CHG-1EACF665A4",
+      "activityId": "REVIEW-0214",
+      "assetId": "asset-023",
+      "actor": "svc-035",
+      "owner": "Security Engineering",
+      "approvedBy": "requestor-only",
+      "status": "APPROVED",
+      "startsAt": "2026-06-19T07:09:01.000Z",
+      "endsAt": "2026-06-19T09:09:01.000Z",
+      "purpose": "Authorized inventory and deployment activity"
+    },
+    {
+      "changeId": "CHG-00A7EAB784",
+      "activityId": "REVIEW-0194",
+      "assetId": "asset-003",
+      "actor": "svc-015",
+      "owner": "Security Engineering",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-27T09:40:21.000Z",
+      "endsAt": "2026-06-27T10:40:21.000Z",
+      "purpose": "Authorized inventory and deployment activity"
+    },
+    {
+      "changeId": "CHG-0D9C7BAFE1",
+      "activityId": "REVIEW-0294",
+      "assetId": "asset-007",
+      "actor": "svc-007",
+      "owner": "Security Engineering",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-15T09:31:28.000Z",
+      "endsAt": "2026-06-15T10:31:28.000Z",
+      "purpose": "Authorized inventory and deployment activity"
+    },
+    {
+      "changeId": "CHG-132954534C",
+      "activityId": "REVIEW-0172",
+      "assetId": "asset-029",
+      "actor": "svc-029",
+      "owner": "Platform",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-05T09:25:19.000Z",
+      "endsAt": "2026-06-05T10:25:19.000Z",
+      "purpose": "Approved maintenance and validation window"
+    },
+    {
+      "changeId": "CHG-1C55D32F66",
+      "activityId": "REVIEW-0062",
+      "assetId": "asset-015",
+      "actor": "svc-027",
+      "owner": "Security Engineering",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-07T09:27:22.000Z",
+      "endsAt": "2026-06-07T10:27:22.000Z",
+      "purpose": "Authorized inventory and deployment activity"
+    },
+    {
+      "changeId": "CHG-2E098A62A0",
+      "activityId": "REVIEW-0265",
+      "assetId": "asset-026",
+      "actor": "svc-014",
+      "owner": "IT Operations",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-14T09:11:39.000Z",
+      "endsAt": "2026-06-14T10:11:39.000Z",
+      "purpose": "Controlled migration rehearsal"
+    },
+    {
+      "changeId": "CHG-5743EE6A1F",
+      "activityId": "REVIEW-0046",
+      "assetId": "asset-047",
+      "actor": "svc-011",
+      "owner": "Security Engineering",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-19T09:16:26.000Z",
+      "endsAt": "2026-06-19T10:16:26.000Z",
+      "purpose": "Authorized inventory and deployment activity"
+    },
+    {
+      "changeId": "CHG-1FA8D56DE8",
+      "activityId": "REVIEW-0327",
+      "assetId": "asset-040",
+      "actor": "svc-004",
+      "owner": "Data Services",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-20T09:54:01.000Z",
+      "endsAt": "2026-06-20T10:54:01.000Z",
+      "purpose": "Scheduled resilience exercise"
+    },
+    {
+      "changeId": "CHG-44BD3B4010",
+      "activityId": "REVIEW-0232",
+      "assetId": "asset-041",
+      "actor": "svc-017",
+      "owner": "Platform",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-09T08:49:06.000Z",
+      "endsAt": "2026-06-09T09:49:06.000Z",
+      "purpose": "Approved maintenance and validation window"
+    },
+    {
+      "changeId": "CHG-16E11FBF61",
+      "activityId": "REVIEW-0140",
+      "assetId": "asset-045",
+      "actor": "svc-033",
+      "owner": "Platform",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-01T09:03:27.000Z",
+      "endsAt": "2026-06-01T10:03:27.000Z",
+      "purpose": "Approved maintenance and validation window"
+    },
+    {
+      "changeId": "CHG-A42A733D4C",
+      "activityId": "REVIEW-0009",
+      "assetId": "asset-010",
+      "actor": "svc-010",
+      "owner": "IT Operations",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-10T08:51:09.000Z",
+      "endsAt": "2026-06-10T09:51:09.000Z",
+      "purpose": "Controlled migration rehearsal"
+    },
+    {
+      "changeId": "CHG-C925E12D48",
+      "activityId": "REVIEW-0349",
+      "assetId": "asset-014",
+      "actor": "svc-026",
+      "owner": "IT Operations",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-14T08:51:50.000Z",
+      "endsAt": "2026-06-14T09:51:50.000Z",
+      "purpose": "Controlled migration rehearsal"
+    },
+    {
+      "changeId": "CHG-E139A4648B",
+      "activityId": "REVIEW-0241",
+      "assetId": "asset-002",
+      "actor": "svc-026",
+      "owner": "IT Operations",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-18T08:55:15.000Z",
+      "endsAt": "2026-06-18T09:55:15.000Z",
+      "purpose": "Controlled migration rehearsal"
+    },
+    {
+      "changeId": "CHG-D4FDACAEBB",
+      "activityId": "REVIEW-0272",
+      "assetId": "asset-033",
+      "actor": "svc-021",
+      "owner": "Platform",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-21T09:16:26.000Z",
+      "endsAt": "2026-06-21T10:16:26.000Z",
+      "purpose": "Approved maintenance and validation window"
+    },
+    {
+      "changeId": "CHG-2D47EFDBE4",
+      "activityId": "REVIEW-0153",
+      "assetId": "asset-010",
+      "actor": "svc-010",
+      "owner": "IT Operations",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-14T09:12:20.000Z",
+      "endsAt": "2026-06-14T10:12:20.000Z",
+      "purpose": "Controlled migration rehearsal"
+    },
+    {
+      "changeId": "CHG-877E9D0075",
+      "activityId": "REVIEW-0191",
+      "assetId": "asset-048",
+      "actor": "svc-012",
+      "owner": "Data Services",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-24T09:38:18.000Z",
+      "endsAt": "2026-06-24T10:38:18.000Z",
+      "purpose": "Scheduled resilience exercise"
+    },
+    {
+      "changeId": "CHG-C370843902",
+      "activityId": "REVIEW-0179",
+      "assetId": "asset-036",
+      "actor": "svc-036",
+      "owner": "Data Services",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-12T09:30:06.000Z",
+      "endsAt": "2026-06-12T10:30:06.000Z",
+      "purpose": "Scheduled resilience exercise"
+    },
+    {
+      "changeId": "CHG-710A73AB22",
+      "activityId": "REVIEW-0207",
+      "assetId": "asset-016",
+      "actor": "svc-028",
+      "owner": "Data Services",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-12T09:49:14.000Z",
+      "endsAt": "2026-06-12T10:49:14.000Z",
+      "purpose": "Scheduled resilience exercise"
+    },
+    {
+      "changeId": "CHG-6AA21C4B6E",
+      "activityId": "REVIEW-0324",
+      "assetId": "asset-037",
+      "actor": "svc-001",
+      "owner": "Platform",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-17T09:51:58.000Z",
+      "endsAt": "2026-06-17T10:51:58.000Z",
+      "purpose": "Approved maintenance and validation window"
+    },
+    {
+      "changeId": "CHG-2D639149FE",
+      "activityId": "REVIEW-0359",
+      "assetId": "asset-024",
+      "actor": "svc-036",
+      "owner": "Data Services",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-24T08:58:40.000Z",
+      "endsAt": "2026-06-24T09:58:40.000Z",
+      "purpose": "Scheduled resilience exercise"
+    },
+    {
+      "changeId": "CHG-EC9E143A73",
+      "activityId": "REVIEW-0338",
+      "assetId": "asset-003",
+      "actor": "svc-015",
+      "owner": "Security Engineering",
+      "approvedBy": "requestor-only",
+      "status": "APPROVED",
+      "startsAt": "2026-06-03T07:16:32.000Z",
+      "endsAt": "2026-06-03T09:16:32.000Z",
+      "purpose": "Authorized inventory and deployment activity"
+    },
+    {
+      "changeId": "CHG-F3E45BCAC5",
+      "activityId": "REVIEW-0107",
+      "assetId": "asset-012",
+      "actor": "svc-036",
+      "owner": "Data Services",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-24T09:58:07.000Z",
+      "endsAt": "2026-06-24T10:58:07.000Z",
+      "purpose": "Scheduled resilience exercise"
+    },
+    {
+      "changeId": "CHG-4F88167498",
+      "activityId": "REVIEW-0090",
+      "assetId": "asset-043",
+      "actor": "svc-019",
+      "owner": "Security Engineering",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-07T09:46:30.000Z",
+      "endsAt": "2026-06-07T10:46:30.000Z",
+      "purpose": "Authorized inventory and deployment activity"
+    },
+    {
+      "changeId": "CHG-6703C32EB1",
+      "activityId": "REVIEW-0010",
+      "assetId": "asset-011",
+      "actor": "svc-011",
+      "owner": "Security Engineering",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-11T08:51:50.000Z",
+      "endsAt": "2026-06-11T09:51:50.000Z",
+      "purpose": "Authorized inventory and deployment activity"
+    },
+    {
+      "changeId": "CHG-C4C865B00A",
+      "activityId": "REVIEW-0287",
+      "assetId": "asset-048",
+      "actor": "svc-036",
+      "owner": "Data Services",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-08T09:26:41.000Z",
+      "endsAt": "2026-06-08T10:26:41.000Z",
+      "purpose": "Scheduled resilience exercise"
+    },
+    {
+      "changeId": "CHG-C75CF20A46",
+      "activityId": "REVIEW-0221",
+      "assetId": "asset-030",
+      "actor": "svc-006",
+      "owner": "IT Operations",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-26T09:58:48.000Z",
+      "endsAt": "2026-06-26T10:58:48.000Z",
+      "purpose": "Controlled migration rehearsal"
+    },
+    {
+      "changeId": "CHG-C3669C3CB6",
+      "activityId": "REVIEW-0197",
+      "assetId": "asset-006",
+      "actor": "svc-018",
+      "owner": "IT Operations",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-02T09:42:24.000Z",
+      "endsAt": "2026-06-02T10:42:24.000Z",
+      "purpose": "Controlled migration rehearsal"
+    },
+    {
+      "changeId": "CHG-25E5C2DC41",
+      "activityId": "REVIEW-0049",
+      "assetId": "asset-002",
+      "actor": "svc-014",
+      "owner": "IT Operations",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-22T09:18:29.000Z",
+      "endsAt": "2026-06-22T10:18:29.000Z",
+      "purpose": "Controlled migration rehearsal"
+    },
+    {
+      "changeId": "CHG-D5D7AB8283",
+      "activityId": "REVIEW-0268",
+      "assetId": "asset-029",
+      "actor": "svc-017",
+      "owner": "Platform",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-17T09:13:42.000Z",
+      "endsAt": "2026-06-17T10:13:42.000Z",
+      "purpose": "Approved maintenance and validation window"
+    },
+    {
+      "changeId": "CHG-FA6D2C2092",
+      "activityId": "REVIEW-0155",
+      "assetId": "asset-012",
+      "actor": "svc-012",
+      "owner": "Data Services",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-16T09:13:42.000Z",
+      "endsAt": "2026-06-16T10:13:42.000Z",
+      "purpose": "Scheduled resilience exercise"
+    },
+    {
+      "changeId": "CHG-59F3F732FF",
+      "activityId": "REVIEW-0020",
+      "assetId": "asset-021",
+      "actor": "svc-021",
+      "owner": "Platform",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-21T08:58:40.000Z",
+      "endsAt": "2026-06-21T09:58:40.000Z",
+      "purpose": "Approved maintenance and validation window"
+    },
+    {
+      "changeId": "CHG-EF2ACC30C0",
+      "activityId": "REVIEW-0057",
+      "assetId": "asset-010",
+      "actor": "svc-022",
+      "owner": "IT Operations",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-02T09:23:57.000Z",
+      "endsAt": "2026-06-02T10:23:57.000Z",
+      "purpose": "Controlled migration rehearsal"
+    },
+    {
+      "changeId": "CHG-BA90DC1D3A",
+      "activityId": "REVIEW-0160",
+      "assetId": "asset-017",
+      "actor": "svc-017",
+      "owner": "Platform",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-21T09:17:07.000Z",
+      "endsAt": "2026-06-21T10:17:07.000Z",
+      "purpose": "Approved maintenance and validation window"
+    },
+    {
+      "changeId": "CHG-8F69538CA2",
+      "activityId": "REVIEW-0364",
+      "assetId": "asset-029",
+      "actor": "svc-005",
+      "owner": "Platform",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-01T09:02:05.000Z",
+      "endsAt": "2026-06-01T10:02:05.000Z",
+      "purpose": "Approved maintenance and validation window"
+    },
+    {
+      "changeId": "CHG-7F3338EC27",
+      "activityId": "REVIEW-0212",
+      "assetId": "asset-021",
+      "actor": "svc-033",
+      "owner": "Platform",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-17T09:52:39.000Z",
+      "endsAt": "2026-06-17T10:52:39.000Z",
+      "purpose": "Approved maintenance and validation window"
+    },
+    {
+      "changeId": "CHG-FDC798E52C",
+      "activityId": "REVIEW-0371",
+      "assetId": "asset-036",
+      "actor": "svc-012",
+      "owner": "Data Services",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-08T09:06:52.000Z",
+      "endsAt": "2026-06-08T10:06:52.000Z",
+      "purpose": "Scheduled resilience exercise"
+    },
+    {
+      "changeId": "CHG-DF441E5B3D",
+      "activityId": "REVIEW-0365",
+      "assetId": "asset-030",
+      "actor": "svc-unapproved",
+      "owner": "IT Operations",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-02T06:17:46.000Z",
+      "endsAt": "2026-06-02T08:17:46.000Z",
+      "purpose": "Controlled migration rehearsal"
+    },
+    {
+      "changeId": "CHG-864B39C8C1",
+      "activityId": "REVIEW-0186",
+      "assetId": "asset-043",
+      "actor": "svc-007",
+      "owner": "Security Engineering",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-19T09:34:53.000Z",
+      "endsAt": "2026-06-19T10:34:53.000Z",
+      "purpose": "Authorized inventory and deployment activity"
+    },
+    {
+      "changeId": "CHG-78FF8E899D",
+      "activityId": "REVIEW-0330",
+      "assetId": "asset-043",
+      "actor": "svc-007",
+      "owner": "Security Engineering",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-23T09:56:04.000Z",
+      "endsAt": "2026-06-23T10:56:04.000Z",
+      "purpose": "Authorized inventory and deployment activity"
+    },
+    {
+      "changeId": "CHG-E109DA8ACB",
+      "activityId": "REVIEW-0148",
+      "assetId": "asset-005",
+      "actor": "svc-005",
+      "owner": "Platform",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-09T09:08:55.000Z",
+      "endsAt": "2026-06-09T10:08:55.000Z",
+      "purpose": "Approved maintenance and validation window"
+    },
+    {
+      "changeId": "CHG-1187771C46",
+      "activityId": "REVIEW-0013",
+      "assetId": "asset-014",
+      "actor": "svc-unapproved",
+      "owner": "IT Operations",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-14T06:08:53.000Z",
+      "endsAt": "2026-06-14T08:08:53.000Z",
+      "purpose": "Controlled migration rehearsal"
+    },
+    {
+      "changeId": "CHG-DED4261374",
+      "activityId": "REVIEW-0238",
+      "assetId": "asset-047",
+      "actor": "svc-023",
+      "owner": "Security Engineering",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-15T08:53:12.000Z",
+      "endsAt": "2026-06-15T09:53:12.000Z",
+      "purpose": "Authorized inventory and deployment activity"
+    },
+    {
+      "changeId": "CHG-3C84873D3F",
+      "activityId": "REVIEW-0147",
+      "assetId": "asset-004",
+      "actor": "svc-004",
+      "owner": "Data Services",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-08T09:08:14.000Z",
+      "endsAt": "2026-06-08T10:08:14.000Z",
+      "purpose": "Scheduled resilience exercise"
+    },
+    {
+      "changeId": "CHG-B0CB790E51",
+      "activityId": "REVIEW-0096",
+      "assetId": "asset-001",
+      "actor": "svc-025",
+      "owner": "Platform",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-13T09:50:36.000Z",
+      "endsAt": "2026-06-13T10:50:36.000Z",
+      "purpose": "Approved maintenance and validation window"
+    },
+    {
+      "changeId": "CHG-E8824196A8",
+      "activityId": "REVIEW-0285",
+      "assetId": "asset-046",
+      "actor": "svc-unapproved",
+      "owner": "IT Operations",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-06T06:40:19.000Z",
+      "endsAt": "2026-06-06T08:40:19.000Z",
+      "purpose": "Controlled migration rehearsal"
+    },
+    {
+      "changeId": "CHG-BF8E1AF2AB",
+      "activityId": "REVIEW-0108",
+      "assetId": "asset-999",
+      "actor": "svc-001",
+      "owner": "Platform",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-25T07:13:48.000Z",
+      "endsAt": "2026-06-25T09:13:48.000Z",
+      "purpose": "Approved maintenance and validation window"
+    },
+    {
+      "changeId": "CHG-A1B6A09940",
+      "activityId": "REVIEW-0288",
+      "assetId": "asset-001",
+      "actor": "svc-001",
+      "owner": "Platform",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-09T09:27:22.000Z",
+      "endsAt": "2026-06-09T10:27:22.000Z",
+      "purpose": "Approved maintenance and validation window"
+    },
+    {
+      "changeId": "CHG-73830637E9",
+      "activityId": "REVIEW-0067",
+      "assetId": "asset-020",
+      "actor": "svc-032",
+      "owner": "Data Services",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-12T09:30:47.000Z",
+      "endsAt": "2026-06-12T10:30:47.000Z",
+      "purpose": "Scheduled resilience exercise"
+    },
+    {
+      "changeId": "CHG-0BDCDF0B0A",
+      "activityId": "REVIEW-0300",
+      "assetId": "asset-013",
+      "actor": "svc-013",
+      "owner": "Platform",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-21T09:35:34.000Z",
+      "endsAt": "2026-06-21T10:35:34.000Z",
+      "purpose": "Approved maintenance and validation window"
+    },
+    {
+      "changeId": "CHG-9B005ADE17",
+      "activityId": "REVIEW-0269",
+      "assetId": "asset-030",
+      "actor": "svc-018",
+      "owner": "IT Operations",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-18T09:14:23.000Z",
+      "endsAt": "2026-06-18T10:14:23.000Z",
+      "purpose": "Controlled migration rehearsal"
+    },
+    {
+      "changeId": "CHG-6A77B73CCB",
+      "activityId": "REVIEW-0024",
+      "assetId": "asset-999",
+      "actor": "svc-025",
+      "owner": "Platform",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-25T06:16:24.000Z",
+      "endsAt": "2026-06-25T08:16:24.000Z",
+      "purpose": "Approved maintenance and validation window"
+    },
+    {
+      "changeId": "CHG-27A64E8E1C",
+      "activityId": "REVIEW-0352",
+      "assetId": "asset-017",
+      "actor": "svc-029",
+      "owner": "Platform",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-17T08:53:53.000Z",
+      "endsAt": "2026-06-17T09:53:53.000Z",
+      "purpose": "Approved maintenance and validation window"
+    },
+    {
+      "changeId": "CHG-1F17D49E51",
+      "activityId": "REVIEW-0104",
+      "assetId": "asset-009",
+      "actor": "svc-033",
+      "owner": "Platform",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-21T09:56:04.000Z",
+      "endsAt": "2026-06-21T10:56:04.000Z",
+      "purpose": "Approved maintenance and validation window"
+    },
+    {
+      "changeId": "CHG-E4DEE8B9BC",
+      "activityId": "REVIEW-0227",
+      "assetId": "asset-036",
+      "actor": "svc-012",
+      "owner": "Data Services",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-04T08:45:41.000Z",
+      "endsAt": "2026-06-04T09:45:41.000Z",
+      "purpose": "Scheduled resilience exercise"
+    },
+    {
+      "changeId": "CHG-BC5F33559C",
+      "activityId": "REVIEW-0070",
+      "assetId": "asset-023",
+      "actor": "svc-035",
+      "owner": "Security Engineering",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-15T09:32:50.000Z",
+      "endsAt": "2026-06-15T10:32:50.000Z",
+      "purpose": "Authorized inventory and deployment activity"
+    },
+    {
+      "changeId": "CHG-E2669F9DBB",
+      "activityId": "REVIEW-0205",
+      "assetId": "asset-014",
+      "actor": "svc-026",
+      "owner": "IT Operations",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-10T09:47:52.000Z",
+      "endsAt": "2026-06-10T10:47:52.000Z",
+      "purpose": "Controlled migration rehearsal"
+    },
+    {
+      "changeId": "CHG-F1BCC6DABC",
+      "activityId": "REVIEW-0203",
+      "assetId": "asset-012",
+      "actor": "svc-024",
+      "owner": "Data Services",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-08T09:46:30.000Z",
+      "endsAt": "2026-06-08T10:46:30.000Z",
+      "purpose": "Scheduled resilience exercise"
+    },
+    {
+      "changeId": "CHG-EC9DD1FCC8",
+      "activityId": "REVIEW-0341",
+      "assetId": "asset-006",
+      "actor": "svc-018",
+      "owner": "IT Operations",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-06T08:46:22.000Z",
+      "endsAt": "2026-06-06T09:46:22.000Z",
+      "purpose": "Controlled migration rehearsal"
+    },
+    {
+      "changeId": "CHG-9EF0384AAB",
+      "activityId": "REVIEW-0047",
+      "assetId": "asset-048",
+      "actor": "svc-012",
+      "owner": "Data Services",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-20T09:17:07.000Z",
+      "endsAt": "2026-06-20T10:17:07.000Z",
+      "purpose": "Scheduled resilience exercise"
+    },
+    {
+      "changeId": "CHG-35690C8864",
+      "activityId": "REVIEW-0002",
+      "assetId": "asset-003",
+      "actor": "svc-003",
+      "owner": "Security Engineering",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-03T08:46:22.000Z",
+      "endsAt": "2026-06-03T09:46:22.000Z",
+      "purpose": "Authorized inventory and deployment activity"
+    },
+    {
+      "changeId": "CHG-2677CCA1F6",
+      "activityId": "REVIEW-0008",
+      "assetId": "asset-009",
+      "actor": "svc-009",
+      "owner": "Platform",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-09T08:50:28.000Z",
+      "endsAt": "2026-06-09T09:50:28.000Z",
+      "purpose": "Approved maintenance and validation window"
+    },
+    {
+      "changeId": "CHG-1E2829FFAE",
+      "activityId": "REVIEW-0366",
+      "assetId": "asset-031",
+      "actor": "svc-007",
+      "owner": "Security Engineering",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-03T09:03:27.000Z",
+      "endsAt": "2026-06-03T10:03:27.000Z",
+      "purpose": "Authorized inventory and deployment activity"
+    },
+    {
+      "changeId": "CHG-57E9A37AD0",
+      "activityId": "REVIEW-0121",
+      "assetId": "asset-026",
+      "actor": "svc-014",
+      "owner": "IT Operations",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-10T08:50:28.000Z",
+      "endsAt": "2026-06-10T09:50:28.000Z",
+      "purpose": "Controlled migration rehearsal"
+    },
+    {
+      "changeId": "CHG-6310BD93B1",
+      "activityId": "REVIEW-0066",
+      "assetId": "asset-019",
+      "actor": "svc-031",
+      "owner": "Security Engineering",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-11T09:30:06.000Z",
+      "endsAt": "2026-06-11T10:30:06.000Z",
+      "purpose": "Authorized inventory and deployment activity"
+    },
+    {
+      "changeId": "CHG-34DC281C71",
+      "activityId": "REVIEW-0362",
+      "assetId": "asset-027",
+      "actor": "svc-003",
+      "owner": "Security Engineering",
+      "approvedBy": "requestor-only",
+      "status": "APPROVED",
+      "startsAt": "2026-06-27T06:15:43.000Z",
+      "endsAt": "2026-06-27T08:15:43.000Z",
+      "purpose": "Authorized inventory and deployment activity"
+    },
+    {
+      "changeId": "CHG-567EB6A077",
+      "activityId": "REVIEW-0374",
+      "assetId": "asset-039",
+      "actor": "svc-015",
+      "owner": "Security Engineering",
+      "approvedBy": "requestor-only",
+      "status": "APPROVED",
+      "startsAt": "2026-06-11T06:23:55.000Z",
+      "endsAt": "2026-06-11T08:23:55.000Z",
+      "purpose": "Authorized inventory and deployment activity"
+    },
+    {
+      "changeId": "CHG-09D2982AAB",
+      "activityId": "REVIEW-0038",
+      "assetId": "asset-039",
+      "actor": "svc-003",
+      "owner": "Security Engineering",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-11T09:10:58.000Z",
+      "endsAt": "2026-06-11T10:10:58.000Z",
+      "purpose": "Authorized inventory and deployment activity"
+    },
+    {
+      "changeId": "CHG-5457E26FDC",
+      "activityId": "REVIEW-0280",
+      "assetId": "asset-999",
+      "actor": "svc-029",
+      "owner": "Platform",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-01T06:36:54.000Z",
+      "endsAt": "2026-06-01T08:36:54.000Z",
+      "purpose": "Approved maintenance and validation window"
+    },
+    {
+      "changeId": "CHG-2A254AB18A",
+      "activityId": "REVIEW-0146",
+      "assetId": "asset-003",
+      "actor": "svc-003",
+      "owner": "Security Engineering",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-07T09:07:33.000Z",
+      "endsAt": "2026-06-07T10:07:33.000Z",
+      "purpose": "Authorized inventory and deployment activity"
+    },
+    {
+      "changeId": "CHG-0371D4B7CB",
+      "activityId": "REVIEW-0353",
+      "assetId": "asset-018",
+      "actor": "svc-030",
+      "owner": "IT Operations",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-18T08:54:34.000Z",
+      "endsAt": "2026-06-18T09:54:34.000Z",
+      "purpose": "Controlled migration rehearsal"
+    },
+    {
+      "changeId": "CHG-D5CFF2A5DD",
+      "activityId": "REVIEW-0162",
+      "assetId": "asset-019",
+      "actor": "svc-019",
+      "owner": "Security Engineering",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-23T09:18:29.000Z",
+      "endsAt": "2026-06-23T10:18:29.000Z",
+      "purpose": "Authorized inventory and deployment activity"
+    },
+    {
+      "changeId": "CHG-C75A672F56",
+      "activityId": "REVIEW-0056",
+      "assetId": "asset-999",
+      "actor": "svc-021",
+      "owner": "Platform",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-01T06:38:16.000Z",
+      "endsAt": "2026-06-01T08:38:16.000Z",
+      "purpose": "Approved maintenance and validation window"
+    },
+    {
+      "changeId": "CHG-BCB9D4F520",
+      "activityId": "REVIEW-0361",
+      "assetId": "asset-026",
+      "actor": "svc-unapproved",
+      "owner": "IT Operations",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-26T06:15:02.000Z",
+      "endsAt": "2026-06-26T08:15:02.000Z",
+      "purpose": "Controlled migration rehearsal"
+    },
+    {
+      "changeId": "CHG-1D2E33B1A7",
+      "activityId": "REVIEW-0027",
+      "assetId": "asset-028",
+      "actor": "svc-028",
+      "owner": "Data Services",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-28T09:03:27.000Z",
+      "endsAt": "2026-06-28T10:03:27.000Z",
+      "purpose": "Scheduled resilience exercise"
+    },
+    {
+      "changeId": "CHG-F9BCBD3D6A",
+      "activityId": "REVIEW-0077",
+      "assetId": "asset-030",
+      "actor": "svc-unapproved",
+      "owner": "IT Operations",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-22T06:52:37.000Z",
+      "endsAt": "2026-06-22T08:52:37.000Z",
+      "purpose": "Controlled migration rehearsal"
+    },
+    {
+      "changeId": "CHG-FE4B09FFD5",
+      "activityId": "REVIEW-0127",
+      "assetId": "asset-032",
+      "actor": "svc-020",
+      "owner": "Data Services",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-16T08:54:34.000Z",
+      "endsAt": "2026-06-16T09:54:34.000Z",
+      "purpose": "Scheduled resilience exercise"
+    },
+    {
+      "changeId": "CHG-E7B7621FFD",
+      "activityId": "REVIEW-0063",
+      "assetId": "asset-016",
+      "actor": "svc-028",
+      "owner": "Data Services",
+      "approvedBy": "change-board",
+      "status": "PENDING",
+      "startsAt": "2026-06-08T06:43:03.000Z",
+      "endsAt": "2026-06-08T08:43:03.000Z",
+      "purpose": "Scheduled resilience exercise"
+    },
+    {
+      "changeId": "CHG-988483B040",
+      "activityId": "REVIEW-0225",
+      "assetId": "asset-034",
+      "actor": "svc-010",
+      "owner": "IT Operations",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-02T10:01:32.000Z",
+      "endsAt": "2026-06-02T11:01:32.000Z",
+      "purpose": "Controlled migration rehearsal"
+    },
+    {
+      "changeId": "CHG-7788D0C49A",
+      "activityId": "REVIEW-0223",
+      "assetId": "asset-032",
+      "actor": "svc-008",
+      "owner": "Data Services",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-28T10:00:10.000Z",
+      "endsAt": "2026-06-28T11:00:10.000Z",
+      "purpose": "Scheduled resilience exercise"
+    },
+    {
+      "changeId": "CHG-808386D622",
+      "activityId": "REVIEW-0004",
+      "assetId": "asset-005",
+      "actor": "svc-005",
+      "owner": "Platform",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-05T08:47:44.000Z",
+      "endsAt": "2026-06-05T09:47:44.000Z",
+      "purpose": "Approved maintenance and validation window"
+    },
+    {
+      "changeId": "CHG-6113D8E227",
+      "activityId": "REVIEW-0215",
+      "assetId": "asset-024",
+      "actor": "svc-036",
+      "owner": "Data Services",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-20T09:54:42.000Z",
+      "endsAt": "2026-06-20T10:54:42.000Z",
+      "purpose": "Scheduled resilience exercise"
+    },
+    {
+      "changeId": "CHG-7C8C842BF5",
+      "activityId": "REVIEW-0178",
+      "assetId": "asset-035",
+      "actor": "svc-035",
+      "owner": "Security Engineering",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-11T09:29:25.000Z",
+      "endsAt": "2026-06-11T10:29:25.000Z",
+      "purpose": "Authorized inventory and deployment activity"
+    },
+    {
+      "changeId": "CHG-178502E4C9",
+      "activityId": "REVIEW-0377",
+      "assetId": "asset-042",
+      "actor": "svc-018",
+      "owner": "IT Operations",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-14T09:10:58.000Z",
+      "endsAt": "2026-06-14T10:10:58.000Z",
+      "purpose": "Controlled migration rehearsal"
+    },
+    {
+      "changeId": "CHG-E67FACFBBD",
+      "activityId": "REVIEW-0252",
+      "assetId": "asset-013",
+      "actor": "svc-001",
+      "owner": "Platform",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-01T09:02:46.000Z",
+      "endsAt": "2026-06-01T10:02:46.000Z",
+      "purpose": "Approved maintenance and validation window"
+    },
+    {
+      "changeId": "CHG-80476637AB",
+      "activityId": "REVIEW-0292",
+      "assetId": "asset-005",
+      "actor": "svc-005",
+      "owner": "Platform",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-13T09:30:06.000Z",
+      "endsAt": "2026-06-13T10:30:06.000Z",
+      "purpose": "Approved maintenance and validation window"
+    },
+    {
+      "changeId": "CHG-93660D173B",
+      "activityId": "REVIEW-0095",
+      "assetId": "asset-048",
+      "actor": "svc-024",
+      "owner": "Data Services",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-12T09:49:55.000Z",
+      "endsAt": "2026-06-12T10:49:55.000Z",
+      "purpose": "Scheduled resilience exercise"
+    },
+    {
+      "changeId": "CHG-1357635AF7",
+      "activityId": "REVIEW-0139",
+      "assetId": "asset-044",
+      "actor": "svc-032",
+      "owner": "Data Services",
+      "approvedBy": "change-board",
+      "status": "PENDING",
+      "startsAt": "2026-06-28T06:17:46.000Z",
+      "endsAt": "2026-06-28T08:17:46.000Z",
+      "purpose": "Scheduled resilience exercise"
+    },
+    {
+      "changeId": "CHG-3AE51DD4FC",
+      "activityId": "REVIEW-0312",
+      "assetId": "asset-025",
+      "actor": "svc-025",
+      "owner": "Platform",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-05T09:43:46.000Z",
+      "endsAt": "2026-06-05T10:43:46.000Z",
+      "purpose": "Approved maintenance and validation window"
+    },
+    {
+      "changeId": "CHG-F19AB317D8",
+      "activityId": "REVIEW-0152",
+      "assetId": "asset-009",
+      "actor": "svc-009",
+      "owner": "Platform",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-13T09:11:39.000Z",
+      "endsAt": "2026-06-13T10:11:39.000Z",
+      "purpose": "Approved maintenance and validation window"
+    },
+    {
+      "changeId": "CHG-67365E9937",
+      "activityId": "REVIEW-0061",
+      "assetId": "asset-014",
+      "actor": "svc-026",
+      "owner": "IT Operations",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-06T09:26:41.000Z",
+      "endsAt": "2026-06-06T10:26:41.000Z",
+      "purpose": "Controlled migration rehearsal"
+    },
+    {
+      "changeId": "CHG-DE8E7D680F",
+      "activityId": "REVIEW-0219",
+      "assetId": "asset-028",
+      "actor": "svc-004",
+      "owner": "Data Services",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-24T09:57:26.000Z",
+      "endsAt": "2026-06-24T10:57:26.000Z",
+      "purpose": "Scheduled resilience exercise"
+    },
+    {
+      "changeId": "CHG-DB69759807",
+      "activityId": "REVIEW-0317",
+      "assetId": "asset-030",
+      "actor": "svc-030",
+      "owner": "IT Operations",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-10T09:47:11.000Z",
+      "endsAt": "2026-06-10T10:47:11.000Z",
+      "purpose": "Controlled migration rehearsal"
+    },
+    {
+      "changeId": "CHG-4AAA883470",
+      "activityId": "REVIEW-0198",
+      "assetId": "asset-007",
+      "actor": "svc-019",
+      "owner": "Security Engineering",
+      "approvedBy": "requestor-only",
+      "status": "APPROVED",
+      "startsAt": "2026-06-03T06:58:05.000Z",
+      "endsAt": "2026-06-03T08:58:05.000Z",
+      "purpose": "Authorized inventory and deployment activity"
+    },
+    {
+      "changeId": "CHG-10A6BB739F",
+      "activityId": "REVIEW-0003",
+      "assetId": "asset-004",
+      "actor": "svc-004",
+      "owner": "Data Services",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-04T08:47:03.000Z",
+      "endsAt": "2026-06-04T09:47:03.000Z",
+      "purpose": "Scheduled resilience exercise"
+    },
+    {
+      "changeId": "CHG-2863F1B1C9",
+      "activityId": "REVIEW-0257",
+      "assetId": "asset-018",
+      "actor": "svc-006",
+      "owner": "IT Operations",
+      "approvedBy": "change-board",
+      "status": "APPROVED",
+      "startsAt": "2026-06-06T09:06:11.000Z",
+      "endsAt": "2026-06-06T10:06:11.000Z",
+      "purpose": "Controlled migration rehearsal"
+    }
+  ]
+}
